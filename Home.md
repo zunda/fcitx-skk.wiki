@@ -17,4 +17,5 @@ $ cd fcitx-skk
 $ cd -pr ~/tmp/fcitx-skk/debian .
 $ sudo apt-get install debhelper cmake fcitx-libs-dev libskk-dev libqt4-dev
 $ dpkg-buildpackage -rfakeroot -uc -b
+$ sudo dpkg -i ../fcitx-skk_0.1.1-1_amd64.deb 
 ```
